@@ -7,7 +7,7 @@ import Dashboard from './views/Dashboard/Dashboard.jsx';
 import Resources from "./views/Resources/Resources.jsx";  
 import Assistant from "./views/Assistant/Assistant.jsx";
 import ContentModerator from './views/ContentModerator/ContentModerator.jsx';
-  import Help from './views/Help/Help.jsx'; 
+import Help from './views/Help/Help.jsx'; 
 
 
 export default function App() {

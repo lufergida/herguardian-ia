@@ -43,6 +43,7 @@ Este MVP fue desarrollado para una hackathon, integrando un frontend funcional y
  ┃ ┃ ┣ Register/
  ┃ ┃ ┣ Dashboard/
  ┃ ┃ ┣ Assistant/
+ ┃ ┃ ┣ Help/
  ┃ ┃ ┗ ContentModerator/
  ┃ ┣ App.jsx
  ┃ ┗ main.jsx
